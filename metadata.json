@@ -1,0 +1,5 @@
+{
+  "name": "NeonCrawler: Living Arcade",
+  "description": "An AI-powered autonomous agent that scours the web for playable free games and integrates them into a retro-futuristic arcade dashboard.",
+  "requestFramePermissions": []
+}
